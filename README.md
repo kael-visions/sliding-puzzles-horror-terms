@@ -1,2 +1,8 @@
-# sliding-puzzles-horror-terms
-Official Terms for the Sliding Puzzles: Horror mobile game by Kael Visions.
+# Sliding Puzzles: Horror – Terms & Conditions
+
+Official Terms & Conditions for the **Sliding Puzzles: Horror** mobile game by Kael Visions.
+
+- **Last updated:** December 2026
+- **Contact:** kael.visions@gmail.com
+
+This repository hosts the Terms & Conditions page linked from the game and its Google Play listing.
